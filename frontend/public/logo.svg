@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#0c1836" />
+      <stop offset="60%" stop-color="#070d1d" />
+      <stop offset="100%" stop-color="#040810" />
+    </radialGradient>
+
+    <linearGradient id="cyanBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#4f46e5" />
+    </linearGradient>
+
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="10" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <rect width="512" height="512" rx="128" fill="url(#bgGrad)" stroke="#1e3a8a" stroke-width="8" />
+
+  <circle cx="256" cy="256" r="180" fill="none" stroke="#2563eb" stroke-width="3" stroke-dasharray="8 12" opacity="0.4" />
+  <circle cx="256" cy="256" r="140" fill="none" stroke="#38bdf8" stroke-width="2" opacity="0.3" />
+
+  <g stroke="url(#cyanBlue)" stroke-width="5" opacity="0.75" filter="url(#glow)">
+    <line x1="256" y1="120" x2="140" y2="280" />
+    <line x1="256" y1="120" x2="372" y2="280" />
+    <line x1="140" y1="280" x2="256" y2="380" />
+    <line x1="372" y1="280" x2="256" y2="380" />
+    <line x1="140" y1="280" x2="372" y2="280" />
+  </g>
+
+  <circle cx="256" cy="120" r="18" fill="#38bdf8" filter="url(#glow)" />
+  <circle cx="140" cy="280" r="16" fill="#60a5fa" filter="url(#glow)" />
+  <circle cx="372" cy="280" r="16" fill="#818cf8" filter="url(#glow)" />
+  <circle cx="256" cy="380" r="18" fill="#2563eb" filter="url(#glow)" />
+
+  <g fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+    <path d="M 256,190 L 370,240 L 256,290 L 142,240 Z" fill="url(#cyanBlue)" stroke="#38bdf8" stroke-width="8" />
+    <path d="M 180,258 L 180,310 C 180,335 332,335 332,310 L 332,258" stroke="#ffffff" stroke-width="12" />
+    <path d="M 345,252 L 365,330" stroke="#facc15" stroke-width="10" />
+    <circle cx="365" cy="336" r="10" fill="#facc15" stroke="none" />
+  </g>
+</svg>
