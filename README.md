@@ -23,8 +23,8 @@
 
 You can test the application using the built-in **⚡ One-Click Demo Sign In** on the login page or manually enter:
 
-- **Email:** `manjunath@gmail.com`
-- **Password:** `manjunath@123`
+- **Email:** `----------------`
+- **Password:** `---------------`
 
 ---
 
